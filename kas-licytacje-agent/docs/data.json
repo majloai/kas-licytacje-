@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-11-29T14:43:44.530209",
-  "total": 114,
+  "scraped_at": "2026-11-30T17:38:03.133791",
+  "total": 115,
   "listings": [
     {
       "region": "Dolnośląskie",
@@ -745,6 +745,16 @@
     {
       "region": "Lubuskie",
       "city": "Zielona Góra",
+      "title": "KAS zapobiegła sprzedaży podrabianych rzeczy na bazarze w Słubicach",
+      "url": "https://www.lubuskie.kas.gov.pl/web/ias-zielona-gora/kas-zapobiegla-sprzedazy-podrabianych-rzeczy-na-bazarze-w-slubicach",
+      "category": "Inne ruchomości",
+      "type": "Ogłoszenie",
+      "date": "",
+      "source_url": "https://www.lubuskie.kas.gov.pl/izba-administracji-skarbowej-w-zielonej-gorze/ogloszenia/obwieszczenia-o-licytacjach"
+    },
+    {
+      "region": "Lubuskie",
+      "city": "Zielona Góra",
       "title": "e-TOLLChcesz opłacić swój przejazd pojazdem ciężkim na terenie kraju? Skorzystaj z systemu e-Toll!",
       "url": "https://etoll.gov.pl/",
       "category": "Pojazdy",
@@ -1146,7 +1156,7 @@
   "by_region": {
     "Dolnośląskie": 15,
     "Lubelskie": 57,
-    "Lubuskie": 3,
+    "Lubuskie": 4,
     "Łódzkie": 2,
     "Mazowieckie": 5,
     "Podkarpackie": 4,
@@ -1157,7 +1167,7 @@
     "Zachodniopomorskie": 1
   },
   "by_category": {
-    "Inne ruchomości": 93,
+    "Inne ruchomości": 94,
     "Nieruchomości": 19,
     "Pojazdy": 2
   }
