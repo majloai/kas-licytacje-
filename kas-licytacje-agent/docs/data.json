@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-03T05:47:07.253298",
-  "total": 55,
+  "scraped_at": "2026-12-04T06:27:07.460274",
+  "total": 44,
   "listings": [
     {
       "region": "Dolnośląskie",
@@ -153,6 +153,36 @@
       "source_url": "https://www.gov.pl/web/ias-wroclaw/obwieszczenia-o-licytacjach?page=2&size=10"
     },
     {
+      "region": "Kujawsko-Pomorskie",
+      "city": "Bydgoszcz",
+      "title": "Obwieszczenia o licytacjach",
+      "url": "https://www.kujawsko-pomorskie.kas.gov.pl/web/ias-bydgoszcz/obwieszczenia-o-licytacjach",
+      "category": "Inne ruchomości",
+      "type": "Licytacja",
+      "date": "",
+      "source_url": "https://www.kujawsko-pomorskie.kas.gov.pl/izba-administracji-skarbowej-w-bydgoszczy/ogloszenia/obwieszczenia-o-licytacjach"
+    },
+    {
+      "region": "Kujawsko-Pomorskie",
+      "city": "Bydgoszcz",
+      "title": "Obwieszczenia o licytacjach - zmiany od 1 lipca br.",
+      "url": "https://www.kujawsko-pomorskie.kas.gov.pl/web/pierwszy-us-bydgoszcz/brak-pradu",
+      "category": "Inne ruchomości",
+      "type": "Licytacja",
+      "date": "",
+      "source_url": "https://www.kujawsko-pomorskie.kas.gov.pl/izba-administracji-skarbowej-w-bydgoszczy/ogloszenia/obwieszczenia-o-licytacjach"
+    },
+    {
+      "region": "Kujawsko-Pomorskie",
+      "city": "Bydgoszcz",
+      "title": "e-TOLLChcesz opłacić swój przejazd pojazdem ciężkim na terenie kraju? Skorzystaj z systemu e-Toll!",
+      "url": "https://etoll.gov.pl/",
+      "category": "Pojazdy",
+      "type": "Ogłoszenie",
+      "date": "",
+      "source_url": "https://www.kujawsko-pomorskie.kas.gov.pl/izba-administracji-skarbowej-w-bydgoszczy/ogloszenia/obwieszczenia-o-licytacjach"
+    },
+    {
       "region": "Lubuskie",
       "city": "Zielona Góra",
       "title": "Obwieszczenia o licytacjach - eLicytacje KAS",
@@ -183,16 +213,6 @@
       "source_url": "https://www.lubuskie.kas.gov.pl/izba-administracji-skarbowej-w-zielonej-gorze/ogloszenia/obwieszczenia-o-licytacjach"
     },
     {
-      "region": "Lubuskie",
-      "city": "Zielona Góra",
-      "title": "e-TOLLChcesz opłacić swój przejazd pojazdem ciężkim na terenie kraju? Skorzystaj z systemu e-Toll!",
-      "url": "https://etoll.gov.pl/",
-      "category": "Pojazdy",
-      "type": "Ogłoszenie",
-      "date": "",
-      "source_url": "https://www.lubuskie.kas.gov.pl/izba-administracji-skarbowej-w-zielonej-gorze/ogloszenia/obwieszczenia-o-licytacjach"
-    },
-    {
       "region": "Łódzkie",
       "city": "Łódź",
       "title": "Rusza portal eLicytacje KAS",
@@ -211,26 +231,6 @@
       "type": "Ogłoszenie",
       "date": "",
       "source_url": "https://www.gov.pl/web/ias-lodz/obwieszczenia-o-licytacjach"
-    },
-    {
-      "region": "Małopolskie",
-      "city": "Kraków",
-      "title": "Obwieszczenia o licytacjach",
-      "url": "https://www.malopolskie.kas.gov.pl/izba-administracji-skarbowej-w-krakowie/ogloszenia/obwieszczenia-o-licytacjach",
-      "category": "Inne ruchomości",
-      "type": "Licytacja",
-      "date": "",
-      "source_url": "https://www.malopolskie.kas.gov.pl/izba-administracji-skarbowej-w-krakowie/ogloszenia/obwieszczenia-o-licytacjach"
-    },
-    {
-      "region": "Małopolskie",
-      "city": "Drugi Urząd Skarbowy Kraków",
-      "title": "Obwieszczenia o licytacji",
-      "url": "https://www.malopolskie.kas.gov.pl/drugi-urzad-skarbowy-krakow/ogloszenia/obwieszczenia-o-licytacji",
-      "category": "Inne ruchomości",
-      "type": "Licytacja",
-      "date": "",
-      "source_url": "https://www.malopolskie.kas.gov.pl/drugi-urzad-skarbowy-krakow/ogloszenia/obwieszczenia-o-licytacji"
     },
     {
       "region": "Podkarpackie",
@@ -441,133 +441,21 @@
       "type": "Ogłoszenie",
       "date": "",
       "source_url": "https://www.gov.pl/web/ias-kielce/obwieszczenia-o-licytacjach"
-    },
-    {
-      "region": "Wielkopolskie",
-      "city": "Poznań",
-      "title": "Kule ortopedyczne, materac, wózek dziecięcy, szafka RTV, regał - od 12 października 2026 r. od godz. 9:00 do 26 października do godz. 12:00 - sprzedaż jednostkom prowadzącym skup przedmiotów używanych...",
-      "url": "https://www.wielkopolskie.kas.gov.pl/izba-administracji-skarbowej-w-poznaniu/ogloszenia/obwieszczenia-o-licytacjach/-/asset_publisher/5TaH/content/kule-ortopedyczne-materac-wozek-dzieciecy-szafka-rtv-regal-od-12-pazdziernika-2026-r-od-godz-9-00-do-26-pazdziernika-do-godz-12-00-sprzedaz-jednostkom-prowadzacym-skup-przedmiotow-uzywanych-lub-surowcow-wtornych?redirect=https%3A%2F%2Fwww.wielkopolskie.kas.gov.pl%2Fizba-administracji-skarbowej-w-poznaniu%2Fogloszenia%2Fobwieszczenia-o-licytacjach%3Fp_p_id%3D101_INSTANCE_5TaH%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1",
-      "category": "Inne ruchomości",
-      "type": "Ogłoszenie",
-      "date": "12.10.2026",
-      "source_url": "https://www.wielkopolskie.kas.gov.pl/izba-administracji-skarbowej-w-poznaniu/ogloszenia/obwieszczenia-o-licytacjach"
-    },
-    {
-      "region": "Wielkopolskie",
-      "city": "Poznań",
-      "title": "Obwieszczenie o terminie opisu i oszacowania nieruchomości w Cichowie, gm. Krzywiń, działki nr 6/19, pow. 0,0450 Ha, 23.09.2026 - 16.11.2026",
-      "url": "https://www.wielkopolskie.kas.gov.pl/izba-administracji-skarbowej-w-poznaniu/ogloszenia/obwieszczenia-o-licytacjach/-/asset_publisher/5TaH/content/obwieszczenie-o-terminie-opisu-i-oszacowania-nieruchomosci-w-cichowie-gm-krzywin-dzialki-nr-6-19-pow-0-0450-ha-23-09-2026-16-11-2026?redirect=https%3A%2F%2Fwww.wielkopolskie.kas.gov.pl%2Fizba-administracji-skarbowej-w-poznaniu%2Fogloszenia%2Fobwieszczenia-o-licytacjach%3Fp_p_id%3D101_INSTANCE_5TaH%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1",
-      "category": "Nieruchomości",
-      "type": "Ogłoszenie",
-      "date": "23.09.2026",
-      "source_url": "https://www.wielkopolskie.kas.gov.pl/izba-administracji-skarbowej-w-poznaniu/ogloszenia/obwieszczenia-o-licytacjach"
-    },
-    {
-      "region": "Wielkopolskie",
-      "city": "Poznań",
-      "title": "AKTUALNE OBWIESZCZENIA (OD 1.07.2026) - Portal eLicytacje KAS",
-      "url": "https://www.wielkopolskie.kas.gov.pl/izba-administracji-skarbowej-w-poznaniu/ogloszenia/obwieszczenia-o-licytacjach/-/asset_publisher/5TaH/content/aktualne-obwieszczenia-od-1-07-2026-portal-elicytacje-kas?redirect=https%3A%2F%2Fwww.wielkopolskie.kas.gov.pl%2Fizba-administracji-skarbowej-w-poznaniu%2Fogloszenia%2Fobwieszczenia-o-licytacjach%3Fp_p_id%3D101_INSTANCE_5TaH%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1",
-      "category": "Inne ruchomości",
-      "type": "Licytacja",
-      "date": "01.07.2026",
-      "source_url": "https://www.wielkopolskie.kas.gov.pl/izba-administracji-skarbowej-w-poznaniu/ogloszenia/obwieszczenia-o-licytacjach"
-    },
-    {
-      "region": "Wielkopolskie",
-      "city": "Poznań",
-      "title": "Opis i oszacowanie wartości nieruchomości - rozpocznie się 7 sierpnia 2026 r. o godz. 10:00 - zakończy się 16 października 2026 r. o godz. 10:00 - nieruchomość lokalowa  położona 62-510 Konin ul....",
-      "url": "https://www.wielkopolskie.kas.gov.pl/izba-administracji-skarbowej-w-poznaniu/ogloszenia/obwieszczenia-o-licytacjach/-/asset_publisher/5TaH/content/opis-i-oszacowanie-wartosci-nieruchomosci-rozpocznie-sie-7-sierpnia-2026-r-o-godz-10-00-zakonczy-sie-16-pazdziernika-2026-r-o-godz-10-00-nieruchomosc-lokalowa-polozona-62-510-konin-ul-kardynala-stefana-wyszynskiego-2-43-dla-ktorej-sad-rejonowy-w-koninie-prowadzi-ksiege-wieczysta-oznaczona-nr-kn1n-00075696-5?redirect=https%3A%2F%2Fwww.wielkopolskie.kas.gov.pl%2Fizba-administracji-skarbowej-w-poznaniu%2Fogloszenia%2Fobwieszczenia-o-licytacjach%3Fp_p_id%3D101_INSTANCE_5TaH%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1",
-      "category": "Nieruchomości",
-      "type": "Ogłoszenie",
-      "date": "07.08.2026",
-      "source_url": "https://www.wielkopolskie.kas.gov.pl/izba-administracji-skarbowej-w-poznaniu/ogloszenia/obwieszczenia-o-licytacjach"
-    },
-    {
-      "region": "Wielkopolskie",
-      "city": "Poznań",
-      "title": "Informacja roczna o ruchomościach sprzedanych w trybie art. 104a ustawy o postępowaniu egzekucyjnym w administracji",
-      "url": "https://www.wielkopolskie.kas.gov.pl/izba-administracji-skarbowej-w-poznaniu/ogloszenia/obwieszczenia-o-licytacjach/-/asset_publisher/5TaH/content/informacja-roczna-o-ruchomosciach-sprzedanych-w-trybie-art-104a-ustawy-o-postepowaniu-egzekucyjnym-w-administracji?redirect=https%3A%2F%2Fwww.wielkopolskie.kas.gov.pl%2Fizba-administracji-skarbowej-w-poznaniu%2Fogloszenia%2Fobwieszczenia-o-licytacjach%3Fp_p_id%3D101_INSTANCE_5TaH%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1",
-      "category": "Inne ruchomości",
-      "type": "Ogłoszenie",
-      "date": "",
-      "source_url": "https://www.wielkopolskie.kas.gov.pl/izba-administracji-skarbowej-w-poznaniu/ogloszenia/obwieszczenia-o-licytacjach"
-    },
-    {
-      "region": "Wielkopolskie",
-      "city": "Drugi Urząd Skarbowy w Kaliszu",
-      "title": "Czytaj więcejo AKTUALNE OBWIESZCZENIA (OD 1.07.2026) - Portal eLicytacje KAS",
-      "url": "https://www.wielkopolskie.kas.gov.pl/drugi-urzad-skarbowy-w-kaliszu/ogloszenia/obwieszczenia-o-licytacji/-/asset_publisher/tf9Y/content/aktualne-obwieszczenia-od-1-07-2026-portal-elicytacje-kas?redirect=https%3A%2F%2Fwww.wielkopolskie.kas.gov.pl%2Fdrugi-urzad-skarbowy-w-kaliszu%2Fogloszenia%2Fobwieszczenia-o-licytacji%3Fp_p_id%3D101_INSTANCE_tf9Y%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1",
-      "category": "Inne ruchomości",
-      "type": "Licytacja",
-      "date": "01.07.2026",
-      "source_url": "https://www.wielkopolskie.kas.gov.pl/drugi-urzad-skarbowy-w-kaliszu/ogloszenia/obwieszczenia-o-licytacji"
-    },
-    {
-      "region": "Wielkopolskie",
-      "city": "Drugi Urząd Skarbowy w Kaliszu",
-      "title": "Czytaj więcejo Informacja roczna o ruchomościach sprzedanych w trybie art. 104a ustawy o postępowaniu egzekucyjnym w administracji",
-      "url": "https://www.wielkopolskie.kas.gov.pl/drugi-urzad-skarbowy-w-kaliszu/ogloszenia/obwieszczenia-o-licytacji/-/asset_publisher/tf9Y/content/informacja-roczna-o-ruchomosciach-sprzedanych-w-trybie-art-104a-ustawy-o-postepowaniu-egzekucyjnym-w-administracji?redirect=https%3A%2F%2Fwww.wielkopolskie.kas.gov.pl%2Fdrugi-urzad-skarbowy-w-kaliszu%2Fogloszenia%2Fobwieszczenia-o-licytacji%3Fp_p_id%3D101_INSTANCE_tf9Y%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1",
-      "category": "Inne ruchomości",
-      "type": "Ogłoszenie",
-      "date": "",
-      "source_url": "https://www.wielkopolskie.kas.gov.pl/drugi-urzad-skarbowy-w-kaliszu/ogloszenia/obwieszczenia-o-licytacji"
-    },
-    {
-      "region": "Wielkopolskie",
-      "city": "Urząd Skarbowy Poznań-Wilda",
-      "title": "Czytaj więcejo Kule ortopedyczne, materac, wózek dziecięcy, szafka RTV, regał - od 12 października 2026 r. od godz. 9:00 do 26 października do godz. 12:00 - sprzedaż jednostkom prowadzącym skup przedmiotów używanych lub surowców wtórnych",
-      "url": "https://www.wielkopolskie.kas.gov.pl/urzad-skarbowy-poznan-wilda/ogloszenia/obwieszczenia-o-licytacji/-/asset_publisher/J7fp/content/kule-ortopedyczne-materac-wozek-dzieciecy-szafka-rtv-regal-od-12-pazdziernika-2026-r-od-godz-9-00-do-26-pazdziernika-do-godz-12-00-sprzedaz-jednostkom-prowadzacym-skup-przedmiotow-uzywanych-lub-surowcow-wtornych?redirect=https%3A%2F%2Fwww.wielkopolskie.kas.gov.pl%2Furzad-skarbowy-poznan-wilda%2Fogloszenia%2Fobwieszczenia-o-licytacji%3Fp_p_id%3D101_INSTANCE_J7fp%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1",
-      "category": "Inne ruchomości",
-      "type": "Ogłoszenie",
-      "date": "12.10.2026",
-      "source_url": "https://www.wielkopolskie.kas.gov.pl/urzad-skarbowy-poznan-wilda/ogloszenia/obwieszczenia-o-licytacji"
-    },
-    {
-      "region": "Wielkopolskie",
-      "city": "Urząd Skarbowy w Koninie",
-      "title": "Czytaj więcejo Opis i oszacowanie wartości nieruchomości - rozpocznie się 7 sierpnia 2026 r. o godz. 10:00 - zakończy się 16 października 2026 r. o godz. 10:00 - nieruchomość lokalowa  położona 62-510 Konin ul. Kardynała Stefana Wyszyńskiego 2/43 dla której Sąd Rejonowy w Koninie prowadzi księgę wieczystą  oznaczoną  nr KN1N/00075696/5.",
-      "url": "https://www.wielkopolskie.kas.gov.pl/urzad-skarbowy-w-koninie/ogloszenia/obwieszczenia-o-licytacji/-/asset_publisher/3BJq/content/opis-i-oszacowanie-wartosci-nieruchomosci-rozpocznie-sie-7-sierpnia-2026-r-o-godz-10-00-zakonczy-sie-16-pazdziernika-2026-r-o-godz-10-00-nieruchomosc-lokalowa-polozona-62-510-konin-ul-kardynala-stefana-wyszynskiego-2-43-dla-ktorej-sad-rejonowy-w-koninie-prowadzi-ksiege-wieczysta-oznaczona-nr-kn1n-00075696-5?redirect=https%3A%2F%2Fwww.wielkopolskie.kas.gov.pl%2Furzad-skarbowy-w-koninie%2Fogloszenia%2Fobwieszczenia-o-licytacji%3Fp_p_id%3D101_INSTANCE_3BJq%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1",
-      "category": "Nieruchomości",
-      "type": "Ogłoszenie",
-      "date": "07.08.2026",
-      "source_url": "https://www.wielkopolskie.kas.gov.pl/urzad-skarbowy-w-koninie/ogloszenia/obwieszczenia-o-licytacji"
-    },
-    {
-      "region": "Wielkopolskie",
-      "city": "Urząd Skarbowy w Kościanie",
-      "title": "Czytaj więcejo Obwieszczenie o terminie opisu i oszacowania nieruchomości w Cichowie, gm. Krzywiń, działki nr 6/19, pow. 0,0450 Ha, 23.09.2026 - 16.11.2026",
-      "url": "https://www.wielkopolskie.kas.gov.pl/urzad-skarbowy-w-koscianie/ogloszenia/obwieszczenia-o-licytacji/-/asset_publisher/fIZ5/content/obwieszczenie-o-terminie-opisu-i-oszacowania-nieruchomosci-w-cichowie-gm-krzywin-dzialki-nr-6-19-pow-0-0450-ha-23-09-2026-16-11-2026?redirect=https%3A%2F%2Fwww.wielkopolskie.kas.gov.pl%2Furzad-skarbowy-w-koscianie%2Fogloszenia%2Fobwieszczenia-o-licytacji%3Fp_p_id%3D101_INSTANCE_fIZ5%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1",
-      "category": "Nieruchomości",
-      "type": "Ogłoszenie",
-      "date": "23.09.2026",
-      "source_url": "https://www.wielkopolskie.kas.gov.pl/urzad-skarbowy-w-koscianie/ogloszenia/obwieszczenia-o-licytacji"
-    },
-    {
-      "region": "Zachodniopomorskie",
-      "city": "Szczecin",
-      "title": "Od 1 lipca ruszył portal eLicytacje KAS",
-      "url": "https://www.zachodniopomorskie.kas.gov.pl/izba-administracji-skarbowej-w-szczecinie/ogloszenia/obwieszczenia-o-licytacjach/-/asset_publisher/mKP7/content/od-1-lipca-ruszyl-portal-elicytacje-kas?redirect=https%3A%2F%2Fwww.zachodniopomorskie.kas.gov.pl%2Fizba-administracji-skarbowej-w-szczecinie%2Fogloszenia%2Fobwieszczenia-o-licytacjach%3Fp_p_id%3D101_INSTANCE_mKP7%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D1",
-      "category": "Inne ruchomości",
-      "type": "Licytacja",
-      "date": "",
-      "source_url": "https://www.zachodniopomorskie.kas.gov.pl/izba-administracji-skarbowej-w-szczecinie/ogloszenia/obwieszczenia-o-licytacjach"
     }
   ],
   "by_region": {
     "Dolnośląskie": 15,
-    "Lubuskie": 4,
+    "Kujawsko-Pomorskie": 3,
+    "Lubuskie": 3,
     "Łódzkie": 2,
-    "Małopolskie": 2,
     "Podkarpackie": 4,
     "Podlaskie": 2,
     "Śląskie": 14,
-    "Świętokrzyskie": 1,
-    "Wielkopolskie": 10,
-    "Zachodniopomorskie": 1
+    "Świętokrzyskie": 1
   },
   "by_category": {
-    "Inne ruchomości": 38,
+    "Inne ruchomości": 31,
     "Pojazdy": 1,
-    "Nieruchomości": 16
+    "Nieruchomości": 12
   }
 }
