@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-04T06:27:07.460274",
-  "total": 44,
+  "scraped_at": "2026-12-05T14:47:26.439366",
+  "total": 43,
   "listings": [
     {
       "region": "Dolnośląskie",
@@ -197,16 +197,6 @@
       "city": "Zielona Góra",
       "title": "Informacja roczna o ruchomościach sprzedanych w trybie art. 104 a ustawy o postępowaniu egzekucyjnym w administracji",
       "url": "https://www.lubuskie.kas.gov.pl/web/ias-zielona-gora/informacja-roczna-o-ruchomosciach-sprzedanych-w-trybie-art-104-a-ustawy-o-postepowaniu-egzekucyjnym-w-administracji",
-      "category": "Inne ruchomości",
-      "type": "Ogłoszenie",
-      "date": "",
-      "source_url": "https://www.lubuskie.kas.gov.pl/izba-administracji-skarbowej-w-zielonej-gorze/ogloszenia/obwieszczenia-o-licytacjach"
-    },
-    {
-      "region": "Lubuskie",
-      "city": "Zielona Góra",
-      "title": "KAS zapobiegła sprzedaży podrabianych rzeczy na bazarze w Słubicach",
-      "url": "https://www.lubuskie.kas.gov.pl/web/ias-zielona-gora/kas-zapobiegla-sprzedazy-podrabianych-rzeczy-na-bazarze-w-slubicach",
       "category": "Inne ruchomości",
       "type": "Ogłoszenie",
       "date": "",
@@ -446,7 +436,7 @@
   "by_region": {
     "Dolnośląskie": 15,
     "Kujawsko-Pomorskie": 3,
-    "Lubuskie": 3,
+    "Lubuskie": 2,
     "Łódzkie": 2,
     "Podkarpackie": 4,
     "Podlaskie": 2,
@@ -454,7 +444,7 @@
     "Świętokrzyskie": 1
   },
   "by_category": {
-    "Inne ruchomości": 31,
+    "Inne ruchomości": 30,
     "Pojazdy": 1,
     "Nieruchomości": 12
   }
